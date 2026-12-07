@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>AladdinFarajat.XrmToolBox.ReversePrivilegeLookup</id>
-    <version>1.2026.12.1</version>
+    <version>1.2026.12.3</version>
     <title>Reverse Privilege Lookup</title>
     <authors>Aladdin Farajat</authors>
     <projectUrl>https://github.com/YOUR_GITHUB_USERNAME/XrmToolBox.ReversePrivilegeLookup</projectUrl>
