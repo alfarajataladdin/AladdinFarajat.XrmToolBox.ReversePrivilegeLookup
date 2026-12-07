@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>AladdinFarajat.XrmToolBox.ReversePrivilegeLookup</id>
+    <version>1.2026.12.1</version>
+    <title>Reverse Privilege Lookup</title>
+    <authors>Aladdin Farajat</authors>
+    <projectUrl>https://github.com/YOUR_GITHUB_USERNAME/XrmToolBox.ReversePrivilegeLookup</projectUrl>
+    <iconUrl>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/XrmToolBox.ReversePrivilegeLookup/main/icon80.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>Audit Dataverse security privilege-first: discover every Security Role, Access Depth, and Direct/Team User holding any table or miscellaneous privilege.</description>
+    <releaseNotes>Initial V1 release: Table and Miscellaneous privilege lookup, Access Depth color coding, Direct + Team user resolution, and CSV audit export.</releaseNotes>
+    <tags>XrmToolBox Security Roles Privileges Audit Dataverse</tags>
+    <dependencies>
+      <dependency id="XrmToolBox" version="1.2023.12.68" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="bin\Release\AladdinFarajat.XrmToolBox.ReversePrivilegeLookup.dll" target="lib\net48\Plugins" />
+  </files>
+</package>
